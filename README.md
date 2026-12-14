@@ -10,6 +10,6 @@ Bei Huang, Shaofei Wang, Gang Zeng, Yuru Pei, Hongbin Zha, Yixin Chen, Siyuan Hu
 
 This repository hosts the project website, paper and interactive 360° demonstrations. The Argus research implementation remains private.
 
-Explore the [space station](https://hb-pencil-zero.github.io/argus-page/#orbit-station) or the [bronze portrait](https://hb-pencil-zero.github.io/argus-page/#orbit-silk) in Orbit. Drag to circle the subject and use the wheel or pinch to zoom. Orbit uses lightweight, static 3D models with baked shadows and scene backgrounds. Film and 360° retain the original animation.
+Explore the [space station](https://hb-pencil-zero.github.io/argus-page/#orbit-station) or the [bronze portrait](https://hb-pencil-zero.github.io/argus-page/#orbit-silk) in Orbit. Drag to circle the subject and use the wheel or pinch to zoom. Orbit plays the station’s rotation and all 240 frames of the silk simulation in 3D. Scrub or pause the timeline to inspect a moment from any angle. The camera has a separate auto-orbit control. Film and 360° retain their rendered views.
 
 The orbital scene uses adapted [Solar System Scope](https://www.solarsystemscope.com/textures/) Earth and cloud textures under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The textures were blended, color graded and lit in 3D. Font and viewer library licenses are included in `fonts/` and `vendor/`.
