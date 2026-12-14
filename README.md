@@ -2,7 +2,9 @@
 
 **Self-improving Visual Agents from Unreliable Knowledge**
 
-Bei Huang, Shaofei Wang, Gang Zeng, Yuru Pei, Hongbin Zha, Yixin Chen, Siyuan Huang
+Bei Huang, Shaofei Wang, Gang Zeng, Yuru Pei, Hongbin Zha, Yixin Chen<sup>*†</sup>, Siyuan Huang<sup>†</sup>
+
+<sup>*</sup>Project lead &nbsp; <sup>†</sup>Corresponding authors
 
 [Project page](https://hb-pencil-zero.github.io/argus-page/) · [Preprint](https://hb-pencil-zero.github.io/argus-page/Argus.pdf) · [BibTeX](https://hb-pencil-zero.github.io/argus-page/assets/Argus.bib)
 
