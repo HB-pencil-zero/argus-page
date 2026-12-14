@@ -4,7 +4,7 @@
 
 Bei Huang, Shaofei Wang, Gang Zeng, Yuru Pei, Hongbin Zha, Yixin Chen, Siyuan Huang
 
-[Project page](https://hb-pencil-zero.github.io/argus-page/) · [中文](https://hb-pencil-zero.github.io/argus-page/?lang=zh) · [Preprint](https://hb-pencil-zero.github.io/argus-page/Argus.pdf) · [BibTeX](https://hb-pencil-zero.github.io/argus-page/assets/Argus.bib)
+[Project page](https://hb-pencil-zero.github.io/argus-page/) · [Preprint](https://hb-pencil-zero.github.io/argus-page/Argus.pdf) · [BibTeX](https://hb-pencil-zero.github.io/argus-page/assets/Argus.bib)
 
 [![A rotating space station above Earth](assets/cover.jpg)](https://hb-pencil-zero.github.io/argus-page/#gallery)
 
