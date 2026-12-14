@@ -3,10 +3,11 @@
 
 <p align="center">
   Bei Huang<sup>1,2</sup> · Shaofei Wang<sup>2</sup> · Gang Zeng<sup>1</sup> · Yuru Pei<sup>1</sup><br>
-  Hongbin Zha<sup>1,3</sup> · Yixin Chen<sup>2</sup> · Siyuan Huang<sup>2</sup>
+  Hongbin Zha<sup>1,3</sup> · Yixin Chen<sup>2,*†</sup> · Siyuan Huang<sup>2,†</sup>
 </p>
 <p align="center">
-  <sup>1</sup>Peking University &nbsp; <sup>2</sup>BIGAI &nbsp; <sup>3</sup>Anqing Normal University
+  <sup>1</sup>Peking University &nbsp; <sup>2</sup>BIGAI &nbsp; <sup>3</sup>Anqing Normal University<br>
+  <sup>*</sup>Project lead &nbsp; <sup>†</sup>Corresponding authors
 </p>
 
 <p align="center">
