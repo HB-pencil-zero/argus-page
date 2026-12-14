@@ -27,8 +27,8 @@
 <link rel="canonical" href="https://hb-pencil-zero.github.io/argus-page/">
 <link rel="icon" href="assets/iris.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="featured/station.webp" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=en1">
-<script defer src="page.js?v=en1"></script>
+<link rel="stylesheet" href="style.css?v=orbit1">
+<script defer src="page.js?v=orbit1"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -78,6 +78,7 @@
    </div>
    <div class="film-caption">
     <button id="hero-open" data-label="Watch in 360°"><span id="scene-name">The Wandering Earth</span><span class="hero-orbit"><i data-icon="Orbit"></i>360°</span></button>
+    <button id="hero-object" class="hero-orbit"><i data-icon="Box"></i>Orbit</button>
     <div class="arrow-pair"><button class="circle" id="hero-prev" data-label="Previous scene"><i data-icon="ArrowLeft"></i></button><button class="circle" id="hero-next" data-label="Next scene"><i data-icon="ArrowRight"></i></button></div>
    </div>
   </div>
@@ -138,12 +139,14 @@
    </div>
    <div id="pano-slot"><div class="panorama" id="panorama">
     <div id="sphere"></div>
+    <button id="inline-orbit" class="hero-orbit" hidden><i data-icon="Box"></i><span>Orbit</span></button>
     <button id="pano-start"><i data-icon="Orbit"></i><span>Explore 360°</span></button>
     <div id="pano-message" role="status" hidden></div>
     <div class="pano-title"><span></span><small>360°</small></div>
     <div class="transport" id="pano-controls" hidden>
      <button id="pano-play" data-label="Play"><i data-icon="Play"></i></button>
      <input type="range" id="pano-time" min="0" max="1000" value="0" data-label="Playback position">
+     <output id="orbit-angle" aria-hidden="true" aria-live="off" hidden></output>
      <button id="pano-quality" hidden>4K</button>
      <button id="pano-home" data-label="Follow original camera"><i data-icon="Focus"></i></button>
      <button id="pano-out" data-label="Zoom out"><i data-icon="Minus"></i></button>
@@ -190,7 +193,7 @@
 </footer>
 <p class="wrap credits"><span>Earth and cloud textures in the orbital scene adapted from </span><a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
 <dialog id="viewer" aria-labelledby="viewer-title">
- <div class="viewer-top"><div><span id="viewer-index"></span><h3 id="viewer-title"></h3></div><div id="view-mode" role="group" data-label="View"><button id="view-flat" aria-pressed="true"><i data-icon="Film"></i><span>Film</span></button><button id="view-360" aria-pressed="false"><i data-icon="Orbit"></i>360°</button></div><button class="circle" id="dismiss" data-label="Close"><i data-icon="X"></i></button></div>
+ <div class="viewer-top"><div><span id="viewer-index"></span><h3 id="viewer-title"></h3></div><div id="view-mode" role="group" data-label="View"><button id="view-flat" aria-pressed="true"><i data-icon="Film"></i><span>Film</span></button><button id="view-360" aria-pressed="false"><i data-icon="Orbit"></i>360°</button><button id="view-orbit" aria-pressed="false" hidden><i data-icon="Box"></i>Orbit</button></div><button class="circle" id="dismiss" data-label="Close"><i data-icon="X"></i></button></div>
  <div id="pano-modal" hidden></div>
  <video id="viewer-film" muted playsinline controls></video>
  <div class="viewer-bottom"><p id="viewer-desc"></p><button class="circle" id="prev" data-label="Previous clip"><i data-icon="ArrowLeft"></i></button><button class="circle" id="next" data-label="Next clip"><i data-icon="ArrowRight"></i></button></div>
