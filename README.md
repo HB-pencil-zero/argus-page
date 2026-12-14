@@ -17,7 +17,9 @@
   <a href="https://hb-pencil-zero.github.io/argus-page/assets/Argus.bib"><img height="23" src="assets/bibtex.svg" alt="BibTeX"></a>
 </p>
 
-**Argus** helps visual agents learn from documentation, code and forum posts without updating model weights. It tests proposed fixes in the scene where an agent failed, then saves the skills that work for later tasks.
+How do you get a visual agent to build a convincing 3D scene when its first render goes wrong?
+
+**Argus** learns the way a 3D artist might. It looks up a fix, tries it in Blender and checks the result. It saves what works as a skill card the agent can use in the next scene. The model weights stay fixed.
 
 <p align="center">
   <a href="https://hb-pencil-zero.github.io/argus-page/#orbit-station"><img src="assets/station.webp" width="49%" alt="Orbit a rotating space station above Earth"></a>
@@ -29,25 +31,35 @@
   <a href="https://hb-pencil-zero.github.io/argus-page/#explore">All 28 panoramas</a>
 </p>
 
-Drag around either scene as it plays, or pause to examine a single moment from any angle. The gallery showcases qualitative examples. The benchmark results below come from separate evaluations.
+Fly around the rotating station or pause the silk as it slips off a bronze portrait. The [gallery](https://hb-pencil-zero.github.io/argus-page/#gallery) also includes sparkling water pouring over lemon and ice, a flag snapping in a sea wind and a porcelain vase shattering on impact.
 
-## How Argus works
+## How does Argus get better on its own?
 
 ![An agent attempts a task, a teacher identifies a failure, and a proposed fix is tested before it joins the skill library.](assets/method.png)
 
-Suppose a row of blocks floats four centimeters above a board. A teacher identifies the gap, and the agent searches for a fix. The teacher compares attempts with and without that fix and tests proposed checks on correct and deliberately broken examples. Verified skills enter a library the agent can reuse.
+When a 3D artist gets stuck, they turn to the Blender manual, Q&A sites, tutorials, or even research papers. Argus does the same.
 
-## Results
+1. **Check** the skill library for ideas that fit the scene.
+2. **Build** the scene and render a video.
+3. **Review** the video with a teacher, a fresh instance of the same model.
+4. **Fix** each issue by looking up a solution or running a small experiment.
+5. **Verify** the change by rendering the same scene with and without it. Keep only the skill cards that help.
 
-All nine models improved their mean scores on both 4DCodeBench and ALE-3D. The table shows GPT-6 Astra.
+[Watch three attempts at a kitchen sink](https://hb-pencil-zero.github.io/argus-page/#comparisons). At first the water is barely visible and the stopper lands on the counter. On the second try, the water is visible but the stopper floats like a dinner plate. On the third, it fits the drain. The scene passes one of four checks, then three, then all four. The basin is still too shallow.
+
+## Does Argus help other models?
+
+All nine models scored higher with Argus on both 4DCodeBench and ALE-3D, including DeepSeek, Gemini, Qwen and GLM. These evaluations are separate from the gallery demos. Here’s how GPT-6 Astra performed.
 
 | Evaluation | Metric | Agent alone | With Argus |
 | --- | --- | ---: | ---: |
 | 4DCodeBench | Mean of five reconstruction metrics | 0.77 | **0.83** |
 | ALE-3D | Mean of eight continuous metrics | 0.54 | **0.67** |
-| Held-out physics setup | Pass rate | 12.7% | **50.3%** |
+| Held-out physics setup, round 4 | Pass rate | 12.7% | **50.3%** |
 
-On the first two benchmarks, agents worked on the scored tasks for ten rounds without seeing benchmark scores. In the physics experiment, the agent built a library on 11 tasks with grading feedback and was evaluated on 11 held-out tasks.
+On the first two benchmarks, agents worked on the scored tasks for ten rounds without seeing benchmark scores. In the physics experiment, the agent built a library on 11 tasks with grading feedback. We tested it on 11 new tasks.
+
+Skills from 4D reconstruction also helped with 3D grounding, 3D question answering and physics video generation. On NewtonGen, GPT-6 Astra produced 20 physically valid videos out of 24 with the library, up from 10 on its own.
 
 [Explore all nine models](https://hb-pencil-zero.github.io/argus-page/#results) · [Download results as CSV](https://hb-pencil-zero.github.io/argus-page/assets/results.csv)
 
