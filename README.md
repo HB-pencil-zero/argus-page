@@ -67,7 +67,7 @@ Skills from 4D reconstruction also helped with 3D grounding, 3D question answeri
 
 ```bibtex
 @misc{huang2026argus,
-  title  = {{Argus}: Self-improving Visual Agents from Unreliable Knowledge},
+  title = {{Argus}: Self-improving Visual Agents from Unreliable Knowledge},
   author = {Huang, Bei and
             Wang, Shaofei and
             Zeng, Gang and
@@ -75,8 +75,9 @@ Skills from 4D reconstruction also helped with 3D grounding, 3D question answeri
             Zha, Hongbin and
             Chen, Yixin and
             Huang, Siyuan},
-  year   = {2026},
-  note   = {Preprint}
+  year = {2026},
+  howpublished = {Preprint},
+  url = {https://hb-pencil-zero.github.io/argus-page/Argus.pdf}
 }
 ```
 
