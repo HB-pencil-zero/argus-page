@@ -11,27 +11,27 @@
 </p>
 
 <p align="center">
-  <a href="https://hb-pencil-zero.github.io/argus-page/Argus.pdf"><img height="23" src="assets/paper.svg" alt="Paper"></a>
-  <a href="https://hb-pencil-zero.github.io/argus-page/"><img height="23" src="assets/project.svg" alt="Project page"></a>
-  <a href="https://hb-pencil-zero.github.io/argus-page/#gallery"><img height="23" src="assets/gallery.svg" alt="Interactive gallery"></a>
-  <a href="https://hb-pencil-zero.github.io/argus-page/assets/Argus.bib"><img height="23" src="assets/bibtex.svg" alt="BibTeX"></a>
+  <a href="https://hb-pencil-zero.github.io/argus/Argus.pdf"><img height="23" src="assets/paper.svg" alt="Paper"></a>
+  <a href="https://hb-pencil-zero.github.io/argus/"><img height="23" src="assets/project.svg" alt="Project page"></a>
+  <a href="https://hb-pencil-zero.github.io/argus/#gallery"><img height="23" src="assets/gallery.svg" alt="Interactive gallery"></a>
+  <a href="https://hb-pencil-zero.github.io/argus/assets/Argus.bib"><img height="23" src="assets/bibtex.svg" alt="BibTeX"></a>
 </p>
 
-How do you get a visual agent to build a convincing 3D scene when its first render goes wrong?
+**[Code, installation and experiments](https://github.com/HB-pencil-zero/argus)** · [Website source](https://github.com/HB-pencil-zero/argus/tree/gh-pages)
 
 **Argus** learns the way a 3D artist might. It looks up a fix, tries it in Blender and checks the result. It saves what works as a skill card the agent can use in the next scene. The model weights stay fixed.
 
 <p align="center">
-  <a href="https://hb-pencil-zero.github.io/argus-page/#orbit-station"><img src="assets/station.webp" width="49%" alt="Orbit a rotating space station above Earth"></a>
-  <a href="https://hb-pencil-zero.github.io/argus-page/#orbit-silk"><img src="assets/silk.webp" width="49%" alt="Orbit a bronze sculpture as red silk lifts away"></a>
+  <a href="https://hb-pencil-zero.github.io/argus/#orbit-station"><img src="assets/station.webp" width="49%" alt="Orbit a rotating space station above Earth"></a>
+  <a href="https://hb-pencil-zero.github.io/argus/#orbit-silk"><img src="assets/silk.webp" width="49%" alt="Orbit a bronze sculpture as red silk lifts away"></a>
 </p>
 <p align="center">
-  <a href="https://hb-pencil-zero.github.io/argus-page/#orbit-station"><strong>Space station</strong></a> &nbsp; · &nbsp;
-  <a href="https://hb-pencil-zero.github.io/argus-page/#orbit-silk"><strong>Silk reveal</strong></a> &nbsp; · &nbsp;
-  <a href="https://hb-pencil-zero.github.io/argus-page/#explore">All 28 panoramas</a>
+  <a href="https://hb-pencil-zero.github.io/argus/#orbit-station"><strong>Space station</strong></a> &nbsp; · &nbsp;
+  <a href="https://hb-pencil-zero.github.io/argus/#orbit-silk"><strong>Silk reveal</strong></a> &nbsp; · &nbsp;
+  <a href="https://hb-pencil-zero.github.io/argus/#explore">All 28 panoramas</a>
 </p>
 
-Fly around the rotating station or pause the silk as it slips off a bronze portrait. The [gallery](https://hb-pencil-zero.github.io/argus-page/#gallery) also includes sparkling water pouring over lemon and ice, a flag snapping in a sea wind and a porcelain vase shattering on impact.
+Fly around the rotating station or pause the silk as it slips off a bronze portrait. The [gallery](https://hb-pencil-zero.github.io/argus/#gallery) also includes sparkling water pouring over lemon and ice, a flag snapping in a sea wind and a porcelain vase shattering on impact.
 
 ## How does Argus get better on its own?
 
@@ -45,7 +45,7 @@ When a 3D artist gets stuck, they turn to the Blender manual, Q&A sites, tutoria
 4. **Fix** each issue by looking up a solution or running a small experiment.
 5. **Verify** the change by rendering the same scene with and without it. Keep only the skill cards that help.
 
-[Watch three attempts at a kitchen sink](https://hb-pencil-zero.github.io/argus-page/#comparisons). At first the water is barely visible and the stopper lands on the counter. On the second try, the water is visible but the stopper floats like a dinner plate. On the third, it fits the drain. The scene passes one of four checks, then three, then all four. The basin is still too shallow.
+[Watch three attempts at a kitchen sink](https://hb-pencil-zero.github.io/argus/#comparisons). At first the water is barely visible and the stopper lands on the counter. On the second try, the water is visible but the stopper floats like a dinner plate. On the third, it fits the drain. The scene passes one of four checks, then three, then all four. The basin is still too shallow.
 
 ## Does Argus help other models?
 
@@ -61,7 +61,7 @@ On the first two benchmarks, agents worked on the scored tasks for ten rounds wi
 
 Skills from 4D reconstruction also helped with 3D grounding, 3D question answering and physics video generation. On NewtonGen, GPT-6 Astra produced 20 physically valid videos out of 24 with the library, up from 10 on its own.
 
-[Explore all nine models](https://hb-pencil-zero.github.io/argus-page/#results) · [Download results as CSV](https://hb-pencil-zero.github.io/argus-page/assets/results.csv)
+[Explore all nine models](https://hb-pencil-zero.github.io/argus/#results) · [Download results as CSV](https://hb-pencil-zero.github.io/argus/assets/results.csv)
 
 ## Citation
 
@@ -77,14 +77,14 @@ Skills from 4D reconstruction also helped with 3D grounding, 3D question answeri
             Huang, Siyuan},
   year = {2026},
   howpublished = {Preprint},
-  url = {https://hb-pencil-zero.github.io/argus-page/Argus.pdf}
+  url = {https://hb-pencil-zero.github.io/argus/Argus.pdf}
 }
 ```
 
-[Download BibTeX](https://hb-pencil-zero.github.io/argus-page/assets/Argus.bib) · [Read the preprint](https://hb-pencil-zero.github.io/argus-page/Argus.pdf)
+[Download BibTeX](https://hb-pencil-zero.github.io/argus/assets/Argus.bib) · [Read the preprint](https://hb-pencil-zero.github.io/argus/Argus.pdf)
 
 ## Availability
 
-This repository shares the paper, results and interactive demonstrations. The [gh-pages branch](https://github.com/HB-pencil-zero/argus-page/tree/gh-pages) hosts the website. The research implementation remains private.
+The [Argus repository](https://github.com/HB-pencil-zero/argus) hosts the code, paper and interactive demonstrations. This repository keeps links from earlier versions of the paper working.
 
 The space station scenes use adapted Earth and cloud textures from [Solar System Scope](https://www.solarsystemscope.com/textures/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
